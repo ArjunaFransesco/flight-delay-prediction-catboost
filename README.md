@@ -119,3 +119,4 @@ jupyter notebook notebooks/flight_delay_prediction_catboost_pipeline.ipynb
 
 <!-- Last Maintenance Audit: 2026-12-02 -->
 <!-- Audit Sync: 09:01:54.189779 #11 -->
+<!-- Audit Sync: 09:01:58.461242 #30 -->
